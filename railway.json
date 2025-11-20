@@ -4,4 +4,3 @@
     "builder": "RAILPACK",
     "buildCommand": "pnpm run seed && pnpm run build"
   }
-}
